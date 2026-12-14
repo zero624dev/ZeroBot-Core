@@ -1,0 +1,29 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "esnext",
+    "lib": ["ES2022"],
+    "moduleResolution": "bundler",
+    
+    "outDir": "./dist",
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "allowJs": true,
+
+    "noImplicitAny": true,
+
+    "paths": {
+      "~/*": ["./src/*"]
+    }
+
+  },
+  "include": ["src/**/*", "eslint.config.mjs"],
+  "exclude": ["node_modules", "dist"]
+}
